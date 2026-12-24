@@ -1,42 +1,96 @@
-# Hi there, I'm Hassan 👋
+# Hi, I'm Hassan Al-Hamed 👋
 
-<h3> AI & Machine Learing Engineer |Data Scintic| Backed Developer</h3>
+### AI Engineer | Backend Developer | Computer Vision Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub!" alt="Welcome to my GitHub!" />
+I build intelligent systems by combining **Artificial Intelligence, Software Engineering, and Backend Development**.
 
-</div>
+I'm particularly interested in Computer Vision, Deep Learning, AI-powered applications, and building scalable systems that take machine learning models from experimentation to real-world deployment.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Engineer;Computer+Vision+%26+Deep+Learning;Backend+%26+AI+Systems+Development;Building+AI+for+Real-World+Applications" alt="Typing SVG" />
 
 ---
 
-🌱 I’m currently learning:  
-- 🤖 Deep Learning and Transformer Architectures  
-- 🌐 Advanced Full-Stack Development with FAST API and Node.js  
-- ☁️ Docker for ML and Web App Deployment  
-- 🗃️ Efficient Database Design with Star-rocks & Clickhouse and MongoDB  
+## 🚀 About Me
 
-💼 Currently building:  
+- 🎓 Computer Science & Artificial Intelligence graduate from Cairo University.
+- 🤖 Interested in Deep Learning, Computer Vision, and Transformer Architectures.
+- ⚙️ Developing backend applications and APIs using Python and FastAPI.
+- 🧠 Exploring LLMs, RAG systems, and AI-powered applications.
+- 🐧 Interested in Linux, Operating Systems, and AI Infrastructure.
+- 📚 Passionate about continuous learning, reading technical papers, and building practical projects.
+
+## 🌱 Currently Learning & Exploring
+
+- **AI & Deep Learning:** Neural Networks, Transformers, Computer Vision, and LLMs.
+- **Backend Engineering:** Python, FastAPI, PostgreSQL, SQLAlchemy, and API Architecture.
+- **AI Engineering:** RAG, LLM Integration, Model Serving, and Deployment.
+- **Systems Engineering:** Linux, Operating Systems, Memory Management, and C++.
+- **Infrastructure:** Docker, Distributed Systems, and Database Optimization.
+
 ---
 
-### 🧰 Languages and Tools
+## 🧰 Tech Stack
 
+### Programming Languages
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2b%2b&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-   <img src="https://img.shields.io/badge/Fastapi-3776AB?style=for-the-badge&logo=Fastapi&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java" />
 </p>
 
+### AI & Machine Learning
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
+</p>
 
+### Backend & Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb,redis" />
+</p>
+
+### Tools & Infrastructure
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,cmake" />
+</p>
+
+---
 
 ## ✨ Featured Projects
--
--
-- <a href="https://github.com/0x0515/Site-Safety-Vision">Site-Safety-Vision</a>
+
+### 🦺 [Site Safety Vision](https://github.com/0x0515/Site-Safety-Vision)
+An AI-powered computer vision system for detecting PPE compliance in construction environments.
+
+- Object detection and person identification.
+- Helmet and safety vest detection.
+- Video processing using YOLO and OpenCV.
+- Automated compliance classification and incident reporting.
+
+### 🌐 Tarjuman
+An AI-powered machine translation project focused on Arabic and English translation.
+
+- Fine-tuning LLaMA-based language models.
+- Evaluating translation quality through human assessments.
+- Exploring multilingual NLP and model adaptation.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0x0515&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x0515&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing AI, Machine Learning, Backend Engineering, and interesting technical projects.
+
+<p align="left">
+  <a href="https://github.com/0x0515">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <!-- Add your LinkedIn URL -->
+  <!-- Add your email -->
+</p>
+
+**Building, learning, and turning ideas into working systems.** 🚀
